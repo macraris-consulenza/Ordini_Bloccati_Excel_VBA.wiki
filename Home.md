@@ -34,12 +34,12 @@ La configurazione dovrà rimanere la stessa ai fini di automazione.
 Il processo di implementazione in VBA prevede i seguenti passaggi
 La configurazione può essere simile a questa figura di seguito illustrata
 
-![IMG SAP transazione VKM1](https://drive.google.com/open?id=1te-zUVomaguC-NgE7LPm-G5j4JOYSzBA)
+[[https://github.com/macraris-consulenza/ordinibloccati_excelvba/blob/master/ob_IMG_SAP_transazione_VKM1.PNG|alt=Esempio Transazione SAP VKM1]]
  
 1. Estrarre in file Excel un elenco dei clienti bloccati e salvare in una cartella predefinita sovrascrivendo quella esistente
 Il file più recente sarà sempre denominato OB_C.xlsx mentre il prospetto precedente che servirà per integrare dati nel nuovo prospetto sarà denominato OB_P.xlsx
 
-![Cartella di lavoro Ordini Bloccati](https://drive.google.com/open?id=1KA4am50VdBUlZclUyeINctn0Yo4aGSIq)
+[[https://github.com/macraris-consulenza/ordinibloccati_excelvba/blob/master/ob_IMG_CartellaLavoro.PNG|alt=Cartella di lavoro]]
  
 > Riporto qui di seguito i codici con commento delle relative azioni
 > Vedasi File Readme di questo progetto VBA Excel Ordini Bloccati
